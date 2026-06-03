@@ -8,6 +8,9 @@ app = Flask(__name__)
 def get_users():
     # Fetch environment variables
     servername = os.getenv('servername')
+    host = os.getenv("servername", "127.0.0.1")
+    port = int(os.getenv("DB_PORT", "3306"))
+
     username = os.getenv('username')
     password = os.getenv('password')
 
@@ -17,6 +20,7 @@ def get_users():
             host=servername,
             user=username,
             password=password,
+            port=port, 
             database='mysql',
             charset='utf8mb4',
             collation='utf8mb4_general_ci'
