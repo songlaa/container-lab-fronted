@@ -1,3 +1,4 @@
-# build the Docker image and push to quay.io/songlaa/container-lab-frontend
-docker build -t quay.io/songlaa/container-lab-frontend:latest .
-docker push quay.io/songlaa/container-lab-frontend:latest
+# Images are built and signed by GitHub Actions (.github/workflows/release.yaml).
+# To release a new version: git tag v1.1 && git push origin v1.1
+# Local build for testing only:
+docker build -t container-lab-frontend:dev .
