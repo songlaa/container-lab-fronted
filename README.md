@@ -5,7 +5,7 @@ App to list mysql users in a web front end. Used in trainings
 ## build
 
 Images are built, signed (cosign keyless) and pushed to `ghcr.io/songlaa/container-lab-frontend` by
-[GitHub Actions](.github/workflows/release.yaml) when a `v*` tag is pushed (e.g. `v1.0` -> `:1.0`).
+[GitHub Actions](.github/workflows/release.yaml) when a `v*` tag is pushed (semver, e.g. `v1.0.0` -> `:1.0` and `:1.0.0`).
 
 The base image (`python:3.9-slim`) is outdated on purpose: the container training lets trainees update it
 and run it as non-root.
